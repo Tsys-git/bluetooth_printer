@@ -1,0 +1,28 @@
+name: bt_printer_plugin
+description: "A Flutter plugin to connect and print via Bluetooth thermal printers."
+version: 1.0.0
+homepage: https://github.com/yourusername/bt_printer_plugin
+repository: https://github.com/yourusername/bt_printer_plugin
+issue_tracker: https://github.com/yourusername/bt_printer_plugin/issues
+license: MIT
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.bt_printer_plugin
+        pluginClass: BtPrinterPlugin
