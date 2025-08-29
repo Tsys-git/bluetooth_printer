@@ -188,5 +188,4 @@ class _PrinterScreenState extends State<PrinterScreen> {
       ),
     );
   }
-
 }

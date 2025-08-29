@@ -14,3 +14,7 @@
 
 ## [0.1.1] - 2025-08-29
  - Nothing is changes just some issues fixed.
+
+
+## [0.1.2] - 2025-08-29
+- Nothing is changes just some issues fixed.

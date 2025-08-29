@@ -21,7 +21,6 @@ class BtPrinterPlugin {
     }).toList();
   }
 
-
   static Future<bool> connect(String address) async {
     return await _channel.invokeMethod<bool>('connect', {"address": address}) ??
         false;
