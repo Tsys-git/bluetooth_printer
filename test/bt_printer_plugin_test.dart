@@ -7,13 +7,13 @@ import 'package:plugin_platform_interface/plugin_platform_interface.dart';
 class MockBtPrinterPluginPlatform
     with MockPlatformInterfaceMixin
     implements BtPrinterPluginPlatform {
-
   @override
   Future<String?> getPlatformVersion() => Future.value('42');
 }
 
 void main() {
-  final BtPrinterPluginPlatform initialPlatform = BtPrinterPluginPlatform.instance;
+  final BtPrinterPluginPlatform initialPlatform =
+      BtPrinterPluginPlatform.instance;
 
   test('$MethodChannelBtPrinterPlugin is the default instance', () {
     expect(initialPlatform, isInstanceOf<MethodChannelBtPrinterPlugin>());
