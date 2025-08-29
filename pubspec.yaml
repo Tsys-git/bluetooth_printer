@@ -1,6 +1,6 @@
 name: bt_printer_plugin
 description: A Flutter plugin for Bluetooth thermal printing using ESC/POS commands.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/Tsys-git/bluetooth_printer
 repository: https://github.com/Tsys-git/bluetooth_printer
 issue_tracker: https://github.com/Tsys-git/bluetooth_printer/issues

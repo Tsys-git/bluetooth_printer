@@ -18,4 +18,4 @@ Supports basic printer discovery, connection, and raw ESC/POS printing.
 
 Add the plugin to your `pubspec.yaml`:
 dependencies:
-  bt_printer_plugin: ^1.0.0
+bt_printer_plugin: ^1.0.0

@@ -11,3 +11,6 @@
 ### Notes
 
 - Android only (iOS not yet implemented)
+
+## [0.1.1] - 2025-08-29
+ - Nothing is changes just some issues fixed.
